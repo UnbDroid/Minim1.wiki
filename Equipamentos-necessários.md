@@ -1,0 +1,1 @@
+Quais equipamentos foram necessários
