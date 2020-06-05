@@ -1,0 +1,1 @@
+Quais entradas e hardwares são necessários para rodar o código
