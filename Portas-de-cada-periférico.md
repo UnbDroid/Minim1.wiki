@@ -1,1 +1,1 @@
-Todos os periféricos possuem portas de Vcc e de Gnd, para que sejam devidamente alimentados. A tensão em cada periférico foi definida na seção Componentes e Placas utilizadas.
+Todos os periféricos possuem portas de Vcc e de Gnd, para que sejam devidamente alimentados. A tensão em cada periférico foi definida na seção [Componentes e placas utilizadas](https://github.com/UnbDroid/Minim1/wiki/Componentes-e-placas-utilizadas).
