@@ -21,6 +21,7 @@ Página inicial da documentação do trabalho realizado pela equipe O Vencedor n
 ## Eletrônica
 
 [Componentes e placas utilizadas](https://github.com/UnbDroid/Minim1/wiki/Componentes-e-placas-utilizadas)
+[Portas de cada periférico](https://github.com/UnbDroid/Minim1/wiki/Portas-de-cada-perif%C3%A9rico)
 
 ## Programação
 ## Mecânica
