@@ -12,3 +12,6 @@ O Desafio Completo era composto de três partes:
 
 As fotos abaixo mostram o desenho técnico da arena.
 
+![Arena1](https://user-images.githubusercontent.com/31426233/84302575-e3157880-ab2b-11ea-95b2-16bc8e8d2486.jpg)
+
+![Arena2](https://user-images.githubusercontent.com/31426233/84302580-e6a8ff80-ab2b-11ea-8fee-9c8af5892a04.jpg)
