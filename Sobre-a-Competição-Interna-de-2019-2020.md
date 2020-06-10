@@ -10,7 +10,7 @@ O Desafio Completo era composto de três partes:
 
 * Um desafio de visão computacional.
 
-As fotos abaixo mostram o desenho técnico da arena.
+As fotos abaixo mostram o desenho técnico da arena. Para mais detalhes, segue o link do [edital](https://docs.google.com/document/d/1gWuFEIHJmoR7ZMU_cRlZmldxPEK5jz_r/edit).
 
 ![Arena1](https://user-images.githubusercontent.com/31426233/84302575-e3157880-ab2b-11ea-95b2-16bc8e8d2486.jpg)
 
