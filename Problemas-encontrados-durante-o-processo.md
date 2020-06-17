@@ -1,9 +1,9 @@
 ## Leitura do LDR instável
 
 ### Descrição do problema
-O primeiro problema foi conseguir fazer os LDRs terem uma leitura que fizesse algum sentido, pois os valores oscilavam muito para uma diferença de cor entre preto e branco desprezível.
+O primeiro problema foi conseguir obter uma leitura dos LDRs que fizesse sentido, pois os valores oscilavam muito para uma diferença de cor entre preto e branco desprezível.
 ### Solução
-O que foi feito para minimizar os problemas foi prender ambos o LED e o LDR próximos um do outro, e dentro de uma cápsula que só permitia que o LDR recebesse informações de um furo apontado para o chão, de forma a identificar com mais precisão quando estava passando por uma superfície branca ou preta.
+Para minimizar os problemas, prendemos ambos o LED e o LDR próximos um do outro e dentro de uma cápsula, que só permitia que o LDR recebesse informações de um furo apontado para o chão, de forma a identificar com mais precisão quando estava passando por uma superfície branca ou preta.
 
 ***
 
