@@ -1,3 +1,3 @@
 ## Arduino 
 
-Houveram dificuldades para encontrar um Arduino que estivesse com todas as portas operacionais, já que pra descobrir se este funciona plenamente é necessário testar todos os pinos e ver se a resposta destes é a esperada.
+Houveram dificuldades para encontrar um Arduino que estivesse com todas as portas operacionais, já que pra descobrir se este funciona plenamente é necessário testar todos os pinos e ver se a resposta destes é a esperada.  Para a verificação dos pinos, há um código pronto no próprio github da Droid, com o endereço a seguir: [Arduino Check](https://github.com/UnbDroid/Wiki/tree/master/Testes/ArduinoCheck)
