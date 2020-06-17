@@ -1,1 +1,1 @@
-Apresentar códigos testes para cada aplicação
+Dentro dos códigos pertencentes à competição, tem a pastas “testes” onde você pode testar cada hardware individual e separadamente.
